@@ -1,0 +1,29 @@
+@import url('../../../node_modules/bootstrap-icons/font/bootstrap-icons.css');
+
+main {
+    background-color: hwb(35 55% 4%);
+  }
+
+
+  .dark-navy {
+    color: rgb(70, 45, 4); 
+  }
+
+/**
+
+  span {
+    color: brown;
+}
+
+i {
+    color: red;
+}
+
+.modal {
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 80%;
+    transform: translate(-50%,-50%);
+}
+    */

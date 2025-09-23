@@ -1,0 +1,45 @@
+<app-header></app-header>
+<main>
+    
+  <div class="container mt-3">
+      <h3 class="m-3 dark-navy">See all Products!</h3>
+      <div class="table-responsive">
+          <table class="m-3 table table-striped table-hover table-bordered">
+              <thead class="text-center">
+                  <tr>
+                      <th scope="col">Art</th>
+                     
+                      <th scope="col">Preis</th>
+                      <th scope="col">Marke</th>
+                      
+                      <th scope="col">Actions</th>
+                  </tr>
+              </thead>
+              <tbody>
+                <tr *ngFor="let shop of shops"> 
+
+                      <td>{{ shop.Art}}</td>
+                      <td>{{ shop.Preis }}</td>
+                      <td>{{ shop.Marke }}</td>
+                    
+                      <td>
+                      <a [routerLink]="['/shop',shop._id]"> <span style='font-size: 1rem' class="bi bi-pencil-square px-5"></span></a>
+                       <span (click)="shop._id && delete(shop._id)" style='font-size: 1,5rem' class="bi bi-trash px-5"></span>
+                  
+                      </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+<div *ngIf="deleted" class="container mt-3">
+  <h3>Product was successfully deleted!</h3>
+  <button type="button" class="btn btn-secondary" (click)="reload(false)">Back to the Shop</button>
+
+    
+    
+  </div>
+
+    
+    
+</main>

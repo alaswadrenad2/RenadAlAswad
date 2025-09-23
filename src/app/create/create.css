@@ -1,0 +1,13 @@
+main {
+    background-color: #e6ad74ba;
+  }
+    
+    legend {
+      font-weight: bold;
+      color: rgb(151, 91, 34);
+    }
+  
+    #imy-label {
+      font-weight: bold;
+      text-align: right;
+    }

@@ -1,0 +1,42 @@
+
+    
+    
+<main class="d-flex min-vh-100">
+
+      <img srcset= "https://static.vecteezy.com/system/resources/thumbnails/044/845/597/small_2x/beauty-salon-logo-template-illustration-of-a-beautiful-woman-face-vector.jpg" 
+         src="assets/logo.jpg" alt="">
+    
+    
+    
+    <fieldset class="container  mt-5">
+
+        <fieldset class="container  mt-5">
+            <legend *ngIf="!Shop" class="mb-4"> Create Product</legend>
+            <form [formGroup]="form" (ng)="create()">
+
+        <div class="mb-3 row">
+          <label class="col-2 col-form-label" for="ArtControl">Art</label>
+          <div class="col-10">
+            <input type="text" class="form-control" id="ArtControl" placeholder="Art"
+            formControlName="ArtControl" />
+          </div>
+        </div>
+
+        <div class="mb-3 row">
+          <label class="col-2 col-form-label" for="Preis">Preis</label>
+          <div class="col-10">
+            <input type="text" class="col-10 form-control" id="Preis" placeholder="0" formControlName="PreisControl" />
+          </div>
+        </div>
+        
+        <div class="mb-3 row">
+          <label class="col-2 col-form-label" for="Marke">Marke</label>
+          <div class="col-10">
+            <input type="text" class="col-10 form-control" id="Marke" placeholder="Marke" formControlName="MarkeControl" />
+          </div>
+        </div>
+            <div class="row ">
+                <button type="submit" class="col-5 btn btn-secondary"(click)="create()">Create</button>
+                <div class="col-2"></div>
+                <button type="button" class="col-5 btn btn-secondary" (click)="cancel() ">Cancel</button>
+            </div>

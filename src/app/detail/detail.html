@@ -1,0 +1,49 @@
+<div style="display: flex; justify-content: center;">
+</div>
+    
+    
+<main class="d-flex min-vh-100">
+  <img srcset= "https://static.vecteezy.com/system/resources/thumbnails/044/845/597/small_2x/beauty-salon-logo-template-illustration-of-a-beautiful-woman-face-vector.jpg" 
+         src="assets/logo.jpg" alt="">
+  <fieldset class="container  mt-5">
+    <legend *ngIf="Shop" class="mb-4">Products from{{ Shop.Art }} update
+    </legend>
+
+        <form [formGroup]="form" (ngSubmit)="update()">
+      
+      <div class="mb-3 row">
+        <label class="col-2 col-form-label" style="font-weight: bold" for="Art">Art</label>
+        <div class="col-10">
+          <input type="text" class="form-control" id="Art" placeholder="Art"
+            formControlName="ArtControl" required (blur)="onBlurArt()" />
+          <div *ngIf="showTitelWarning" class="alert alert-danger">
+            {{form.get('ArtControl')?.errors?.['required'] && 'Please provide a Art such as shirt, trousers etc.' || ERROR_MESSAGE}}
+          </div>
+        </div>
+      </div>
+        <div class="mb-3 row">
+          <label class="col-2 col-form-label" style="font-weight: bold" for="Preis">Preis</label>
+          <div class="col-10">
+            <input type="Preis" class="col-10 form-control" id="Preis" placeholder="preis" formControlName="PreisControl" />
+          </div>
+        </div>
+        <div class="mb-3 row">
+          <label class="col-2 col-form-label" style="font-weight: bold" for="Marke">Marke</label>
+          <div class="col-10">
+            <input type="Marke" class="col-10 form-control" id="Marke" placeholder="Marke" formControlName="MarkeControl" />
+          </div>
+        </div>
+ 
+        <div class="row ">
+
+            <button type="submit" class="col-5 btn btn-secondary">Update</button>
+
+
+
+
+          <div class="col-2"></div>
+          <button type="button" class="col-5 btn btn-secondary" (click)="cancel() ">Cancel</button>
+        </div>
+      </form>
+    </fieldset>
+  </main>
