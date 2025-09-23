@@ -49,13 +49,7 @@ Dadurch wurde die create()-Methode in Angular nicht aufgerufen.
 
 Während der Entwicklung gab es noch ein zweites Problem:
 Der ursprüngliche Code / das Skript war für Angular 15 geschrieben.
-Ich arbeite jedoch mit Angular 20, und dort gibt es einige Untersc<img width="1891" height="915" alt="Create png" src="https://github.com/user-attachments/assets/fc337a9f-b325-4d1a-8c6e-44364c4105a7" /><img width="1881" height="925" alt="Tabelle png" src="https://github.com/user-attachments/assets/8b1b5ca0-9030-44e0-b074-ee34a12a343f" />
-<img width="1890" height="899" alt="Update png" src="https://github.com/user-attachments/assets/f364da4b-8a68-4673-ba87-c84a044d2629" />
-
-hiede:<img width="1877" height="904" alt="Home png" src="https://github.com/user-attachments/assets/f8d376b1-b103-4145-b913-ca4212122b8f" />
-
-
-Komponenten sind jetzt standalone (standalone: true)
+Ich arbeite jedoch mit Angular 20, und dort gibt es einige UnterKomponenten sind jetzt standalone (standalone: true)
 
 Imports wie CommonModule, ReactiveFormsModule müssen direkt in der Komponente angegeben werden
 
@@ -68,4 +62,14 @@ Deshalb musste ich mit Hilfe von ChatGPT einige Änderungen durchführen:
 Neue Schreibweise für imports in den Komponenten
 
 Angepasste Struktur, damit Angular 20 den Code korrekt versteht
+
+
+
+
+hiede:<img width="1877" height="904" alt="Home png" src="https://github.com/user-attachments/assets/f8d376b1-b103-4145-b913-ca4212122b8f" />
+<img width="1881" height="925" alt="Tabelle png" src="https://github.com/user-attachments/assets/8b1b5ca0-9030-44e0-b074-ee34a12a343f" />
+sc<img width="1891" height="915" alt="Create png" src="https://github.com/user-attachments/assets/fc337a9f-b325-4d1a-8c6e-44364c4105a7" />
+<img width="1890" height="899" alt="Update png" src="https://github.com/user-attachments/assets/f364da4b-8a68-4673-ba87-c84a044d2629" />
+
+
 
